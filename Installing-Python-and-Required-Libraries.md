@@ -4,7 +4,7 @@
 
 To install python 3.6.8, [click here](https://www.python.org/downloads/release/python-368/).
 
-If you are using a Anaconda environment, it is possible to either downgrade python or create a seperate environment to run our chatbot.
+If you are using a Anaconda environment, it is possible to either downgrade python or create a seperate environment to run our chatbot. To create a new environment type the following onto an Anaconda Prompt:
 
 `conda create -n myenv python=3.6.8`
  
