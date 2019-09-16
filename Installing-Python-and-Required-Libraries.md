@@ -29,6 +29,7 @@ If you got an error, please make sure you have correctly added Python onto your 
 * rake_nltk
 * pprint
 * awscli
+* simplejson
 
 To installing the required libraries shown above, open a terminal and type the following commands
 
@@ -40,6 +41,7 @@ To installing the required libraries shown above, open a terminal and type the f
 `pip install rake_nltk`  
 `pip install pprint`  
 `pip install awscli`
+`pip install simplejson`
 
 ### Already have python installed but don't know if you have these libraries installed? 
 
