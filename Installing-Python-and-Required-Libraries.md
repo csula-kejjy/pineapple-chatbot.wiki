@@ -3,7 +3,13 @@
 **The current version of our chatbot is dependent on python 3.6.8 due to requiring SpaCy 2.0.0. Installing newer versions of python will cause errors installing some libraries!**
 
 To install python 3.6.8, [click here](https://www.python.org/downloads/release/python-368/).
+
+If you are using a Anaconda environment, it is possible to either downgrade python or create a seperate environment to run our chatbot.
+
+`conda create -n myenv python=3.6.8`
  
+...where `myenv` is the name of the new environment. You can name your envrionment anything you want.
+
 **IMPORTANT: It is important that you add python into your environmental variables if you are using Windows. The python installer will give you the option to add python onto your PATH during installation.** 
 
 This tutorial uses the pip installer that in built in to python to download and install other libraries that are necessary. You can learn more about pip [here](https://pip.pypa.io/en/stable/). After the installation, the pip module will be outdated. To update it, type the following command onto a terminal:
@@ -40,7 +46,7 @@ To installing the required libraries shown above, open a terminal and type the f
 `pip install beautifulsoup4`  
 `pip install rake_nltk`  
 `pip install pprint`  
-`pip install awscli`
+`pip install awscli`  
 `pip install simplejson`
 
 ### Already have python installed but don't know if you have these libraries installed? 
