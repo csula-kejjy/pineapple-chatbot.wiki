@@ -10,8 +10,4 @@ To build and run the React JS code on your local machine, navigate to the **`rea
 
 `npm install`
 
-This will install all the necessary packages required to for this particular project. Finally, to run the code type:
-
-`npm start`
-
-Open a browser and navigate to [http:\\localhost:3000](http:\\localhost:3000)
+This will install all the necessary packages required to for this particular project.
