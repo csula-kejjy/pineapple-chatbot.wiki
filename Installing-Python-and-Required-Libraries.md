@@ -1,8 +1,10 @@
-## Installing and Configuring Python
+## Installing and Configuring Python 3.6.8
 
-To install python, you can download python by installing [Anaconda](https://www.anaconda.com/distribution/), an open source python environment for machine learning that also comes with a lot libraries pre-installed.
+**The current version of our chatbot is dependent on python 3.6.8 due to requiring SpaCy 2.0.0. Installing newer versions of python will cause errors installing some libraries!**
 
-**IMPORTANT: It is important that you add python into your environmental variables if you are using Windows. The anaconda installer will give you the option to add python onto your PATH during installation.** 
+To install python 3.6.8, [click here](https://www.python.org/downloads/release/python-368/).
+ 
+**IMPORTANT: It is important that you add python into your environmental variables if you are using Windows. The python installer will give you the option to add python onto your PATH during installation.** 
 
 This tutorial uses the pip installer that in built in to python to download and install other libraries that are necessary. You can learn more about pip [here](https://pip.pypa.io/en/stable/). After the installation, the pip module will be outdated. To update it, type the following command onto a terminal:
 
@@ -44,4 +46,3 @@ You can type the following command on a terminal to see that libraries you have 
 `pip freeze`
 
 Now just look for the libraries mentioned above!
-
