@@ -1,4 +1,8 @@
-The chatbot uses MySQL to store keywords and urls that are provided by our WebCrawler. To download and install MySQL, [click here](https://dev.mysql.com/downloads/windows/installer/8.0.html).
+The chatbot uses MySQL to store keywords and urls that are provided by our WebCrawler. This information is stored a in database schema named chatbot_dev. The database needs to contain one table named crawler with columns for a id, set of keywords, url, and term. Here is a simple sketch of the database structure
+
+CHATBOT_DEV
+  - crawler
+
 
 After installing mySQl, we will need to setup a database and two tables. Follow these steps:
 
