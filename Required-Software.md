@@ -8,7 +8,7 @@ SpaCy 2.0.0, a machine learning python module requires installing the [Microsoft
 
 The C++ build tools can also be installed through [Microsoft Visual Studio Community](https://visualstudio.microsoft.com/vs/community/), just open the **Visual Studio Installer**, select **Modify**, and click **Desktop development with C++**.
 
-[visual_studio_installer_build_tools]
+![Visual Studio Installer](https://github.com/csula-kejjy/pineapple-chatbot/blob/master/wiki/images/visual_studio_installer_build_tools.PNG?raw=true)
 
 ## Python / Anaconda
 
