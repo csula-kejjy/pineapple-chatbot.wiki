@@ -9,7 +9,7 @@ The ChatBot takes input question about the university from the user, and returns
 
 This is accomplished through the use of a database that holds crawled information from the university website using a Web Crawler. The database contains URLs as well as keywords. We use Amazon Lex to gather intent, then use the database to query for URLs. We then open the queried URLs using python and used spaCy to retrieve direct answers from the HTML.
 
-[DFD 0]
+![Pineapple Chatbot DFD](https://github.com/csula-kejjy/pineapple-chatbot/blob/master/wiki/images/pineapple_chatbot_dfd.png?raw=true)
 
 This flow diagram is a general overview of the entire project. It was taken from our presentation/poster. Please see our presentation and poster links on the sidebar for more helpful visuals/text.
 
@@ -23,6 +23,6 @@ In summary, once you get the server and website set up and running (which we've 
 
 ### A Short Visual
 
-[CHATBOT SCREENSHOT]
+![Pineapple Chatbot Screenshot](https://github.com/csula-kejjy/pineapple-chatbot/blob/master/wiki/images/software_demo.png?raw=true)
 
 These inputs and answers are not hard-coded. The intention (i.e. get email) and subject matter (i.e. the professor name) are intelligently grabbed by the Lex API. Variations on what words or grammar you use or even mispellings should for the most part still be understood by the bot. Lex API uses machine learning and language understanding to do this, all you have to do is train Lex with sample data.
