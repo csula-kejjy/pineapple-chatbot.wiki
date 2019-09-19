@@ -1,4 +1,4 @@
-* [Introduction](https://github.com/csula-kejjy/pineapple-chatbot/wiki/Introduction)
+* [Home](https://github.com/csula-kejjy/pineapple-chatbot/wiki)
 * Setup
   * [Required Software](https://github.com/csula-kejjy/pineapple-chatbot/wiki/Required-Software)
   * [Node JS](https://github.com/csula-kejjy/pineapple-chatbot/wiki/Setup-for-Front-end-(React-JS))
