@@ -17,6 +17,8 @@ Python 3.6.8 is currently required to build and run the ChatBot. You can downloa
 1. `conda install python=3.6.8`  
 2. `conda create -n yourenvname python=3.6.8`  
 
+If you are **NOT** installing Python through Anaconda, you will need to add Python onto your PATH. You can inquire this [forum to get a walk through](https://superuser.com/questions/143119/how-do-i-add-python-to-the-windows-path). Anaconda users can just open a **Anaconda Prompt** to execute any python commands.
+
 ## MySQL
 
 Pineapple Chatbot uses a open-source webcrawler to gather information from the California State University Los Angeles' webpages and store them into a database. Pineappple Chatbot is based on MySQl and is required to run, you can [download the community version of MySQl on their website](https://dev.mysql.com/downloads/windows/installer/8.0.html). The installation can be a handful but Pineapple Chatbot does not require any specific configuration. If you require assistance, please consult their [manual online](https://dev.mysql.com/doc/refman/8.0/en/installing.html).
