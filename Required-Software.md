@@ -1,17 +1,22 @@
 ## Node JS
 
-In order to build and run the ChatBot front-end, you will need to install [Node JS](https://nodejs.org/en/download/). The installation is pretty straightforward.
+In order to build and run Pineapple Chatbot's front-end, you will need to install [Node JS](https://nodejs.org/en/download/). The installation is pretty straightforward.
 
 ## Microsoft Visual Build Tools / Microsoft Visual Studio Community
 
-SpaCy 2.0.0, a machine learning python module requires installing the [Microsoft Visual C++ Build Tools](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=BuildTools&rel=16). This can be installed standalone or through [Microsoft Visual Studio Community](https://visualstudio.microsoft.com/vs/community/).
+SpaCy 2.0.0, a machine learning python module requires installing the [Microsoft Visual C++ Build Tools](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=BuildTools&rel=16). Make sure to select the **Desktop development with C++** workload in the **Visual Studio Installer**. 
+
+The C++ build tools can also be installed through [Microsoft Visual Studio Community](https://visualstudio.microsoft.com/vs/community/), just open the **Visual Studio Installer**, select **Modify**, and click **Desktop development with C++**.
+
+[visual_studio_installer_build_tools]
 
 ## Python / Anaconda
 
-Python 3.6.8 is currently required to build and run the ChatBot. You can download the [Python 3.6.8 through Python.org](https://www.python.org/downloads/release/python-368/). If you are using an Anaconda Environment, you can either (1) downgrade the 'base' environment to Python 3.6.8 or (2) create a separate environment within Anaconda with Python 3.6.8. 
+Python 3.6.8 is currently required to build and run the ChatBot. You can download [Python 3.6.8 through Python.org](https://www.python.org/downloads/release/python-368/). If you are using an Anaconda Environment, you can either (1) downgrade the 'base' environment to Python 3.6.8 or (2) create a separate environment within Anaconda with Python 3.6.8. 
 
 1. `conda install python=3.6.8`  
 2. `conda create -n yourenvname python=3.6.8`  
 
 ## MySQL
 
+Pineapple Chatbot uses a open-source webcrawler to gather information from the California State University Los Angeles' webpages and store them into a database. Pineappple Chatbot is based on MySQl and is required to run, you can [download the community version of MySQl on their website](https://dev.mysql.com/downloads/windows/installer/8.0.html). The installation can be a handful but Pineapple Chatbot does not require any specific configuration. If you require assistance, please consult their [manual online](https://dev.mysql.com/doc/refman/8.0/en/installing.html).
