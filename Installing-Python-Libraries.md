@@ -1,4 +1,4 @@
-## Installing Required Libraries
+The following is a list of libraries that Pineapple Chatbot requires in order to correctly build each module.
 
 * spacy (2.0.0) **DO NOT INSTALL THE NEWEST VERSION OR YOU WILL HAVE TROUBLE BUILDING SPACY LATER!**
 * boto3
