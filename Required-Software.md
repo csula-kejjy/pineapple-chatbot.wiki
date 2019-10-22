@@ -1,6 +1,6 @@
-## Node JS
+## Django
 
-In order to build and run Pineapple Chatbot's front-end, you will need to install [Node JS](https://nodejs.org/en/download/). The installation is pretty straightforward.
+Pineapple Chatbot is built using the Django framework, a full stack application. It is installed as a python library later in this tutorial. [Click here](https://www.djangoproject.com/) to read its documentation.
 
 ## Microsoft Visual Build Tools / Microsoft Visual Studio Community
 
