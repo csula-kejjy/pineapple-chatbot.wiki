@@ -1,23 +1,80 @@
-The following is a list of libraries that Pineapple Chatbot requires in order to correctly build each module.
+The following is a list of libraries that Pineapple Chatbot requires in order to correctly build each module. All of these libraries and easily be installed through the requirements.txt file located in the repository. Use the command:
 
-* spacy (2.0.0) **DO NOT INSTALL THE NEWEST VERSION OR YOU WILL HAVE TROUBLE BUILDING SPACY LATER!**
-* boto3
-* mysql-connector-python
-* nltk
-* beautifulsoup4
-* rake_nltk
-* pprint
-* awscli
-* simplejson
+`..\pineapple-chatbot> pip install -r requirements.txt`
 
-To install the libraries shown above, open a terminal and type the following commands:
-
-`pip install spacy==2.0.0`  
-`pip install boto3`  
-`pip install mysql-connector-python`  
-`pip install nltk`  
-`pip install beautifulsoup4`  
-`pip install rake_nltk`  
-`pip install pprint`  
-`pip install awscli`  
-`pip install simplejson`
+* astroid==2.2.5
+* atomicwrites==1.3.0
+* attrs==19.1.0
+* awscli==1.16.256
+* beautifulsoup4==4.8.1
+* blis==0.4.1
+* boto3==1.9.246
+* botocore==1.12.246
+* certifi==2019.9.11
+* chardet==3.0.4
+* colorama==0.4.1
+* cymem==2.0.2
+* cytoolz==0.9.0.1
+* dill==0.2.9
+* Django==2.2.6
+* docutils==0.15.2
+* en-pineapple==2.2.0
+* ftfy==4.4.3
+* html5lib==1.0.1
+* idna==2.8
+* importlib-metadata==0.19
+* isort==4.3.21
+* jmespath==0.9.4
+* lazy-object-proxy==1.4.2
+* mccabe==0.6.1
+* more-itertools==7.2.0
+* msgpack==0.6.2
+* msgpack-numpy==0.4.4.3
+* msgpack-python==0.5.6
+* murmurhash==0.28.0
+* mysql-connector-python==8.0.17
+* mysqlclient==1.4.4
+* nltk==3.4.5
+* numpy==1.17.2
+* packaging==19.1
+* pandas==0.25.1
+* pathlib==1.0.1
+* plac==0.9.6
+* pluggy==0.12.0
+* pprint==0.1
+* preshed==3.0.2
+* protobuf==3.10.0
+* py==1.8.0
+* pyasn1==0.4.7
+* PyAudio==0.2.11
+* pylint==2.3.1
+* pyodbc==4.0.27
+* pyparsing==2.4.2
+* pytest==5.1.1
+* python-dateutil==2.8.0
+* pytz==2019.3
+* PyYAML==5.1.2
+* rake-nltk==1.0.4
+* regex==2017.4.5
+* requests==2.22.0
+* rsa==3.4.2
+* s3transfer==0.2.1
+* selenium==3.141.0
+* simplejson==3.16.0
+* six==1.12.0
+* soupsieve==1.9.4
+* spacy==2.2.1
+* SpeechRecognition==3.8.1
+* sqlparse==0.3.0
+* srsly==0.1.0
+* thinc==7.1.1
+* toolz==0.10.0
+* tqdm==4.36.1
+* typed-ast==1.4.0
+* ujson==1.35
+* urllib3==1.25.6
+* wasabi==0.2.2
+* wcwidth==0.1.7
+* webencodings==0.5.1
+* wrapt==1.10.11
+* zipp==0.5.2
