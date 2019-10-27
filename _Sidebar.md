@@ -5,5 +5,5 @@
   * [Installing Python Libraries](https://github.com/csula-kejjy/pineapple-chatbot/wiki/Installing-Python-Libraries)
   * [AWS](https://github.com/csula-kejjy/pineapple-chatbot/wiki/Setting-up-AWS)
   * [Code Changes](https://github.com/csula-kejjy/pineapple-chatbot/wiki/Code-Changes)
-* [Building and Running](https://github.com/csula-kejjy/pineapple-chatbot/wiki/Building-and-Running-PineApple-Chatbot)
+* [Building and Running](https://github.com/csula-kejjy/pineapple-chatbot/wiki/Building-and-Running-Pineapple-Chatbot)
 * [Known Issues](https://github.com/csula-kejjy/pineapple-chatbot/wiki/Known-Issues)
