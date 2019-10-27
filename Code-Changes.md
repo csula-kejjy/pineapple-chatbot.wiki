@@ -10,14 +10,6 @@ For **views.py**, there are three changes that are required.
 
 ![Snippet of lines 38 - 46 in App.py](https://github.com/csula-kejjy/pineapple-chatbot/blob/master/wiki/images/app_lines_38_46.PNG?raw=true)
 
-## ..\pineapple-chatbot\app\modules\spider\populate.py
-
-For **populate.py**, there is only one change required.
-
-* Change the **password** parameter to correspond with the password to your local database
-
-![Snippet of line 6 in populate.py](https://github.com/csula-kejjy/pineapple-chatbot/blob/master/wiki/images/populate_line_6.PNG?raw=true)
-
 ## ..\pineapple-chatbot\system\credentials.py
 
 The **credentials.py** file manages the details for the database connection.
