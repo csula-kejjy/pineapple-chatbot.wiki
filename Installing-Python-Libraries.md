@@ -18,7 +18,6 @@ The following is a list of libraries that Pineapple Chatbot requires in order to
 * dill==0.2.9
 * Django==2.2.6
 * docutils==0.15.2
-* en-pineapple==2.2.0
 * ftfy==4.4.3
 * html5lib==1.0.1
 * idna==2.8
@@ -78,3 +77,6 @@ The following is a list of libraries that Pineapple Chatbot requires in order to
 * webencodings==0.5.1
 * wrapt==1.10.11
 * zipp==0.5.2
+* .\app\modules\chatbot\models\pineapple_1_0\en_pineapple-2.2.0\dist\en_pineapple-2.2.0.tar.gz
+
+The last installation is a custom spaCy model which is built and trained for our specific use.
