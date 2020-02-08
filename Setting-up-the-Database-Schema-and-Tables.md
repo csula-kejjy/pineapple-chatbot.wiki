@@ -13,6 +13,6 @@ Create a database/schema called chatbot_dev:
 
 ``CREATE SCHEMA `chatbot_dev`;``
 
-Add a table called crawler:  
+Add a table called crawler:  **(Updated 2/8/2020)**
 
-``CREATE TABLE `chatbot_dev`.`crawler` ( `idcrawler` INT NOT NULL AUTO_INCREMENT, `term` LONGTEXT NULL DEFAULT NULL, `keywords` LONGTEXT NULL DEFAULT NULL, `url` LONGTEXT NULL DEFAULT NULL, PRIMARY KEY (`idcrawler`));``
+``CREATE TABLE `chatbot_dev`.`crawler` ( `idcrawler` INT NOT NULL AUTO_INCREMENT, `url` LONGTEXT NULL DEFAULT NULL, `keywords` LONGTEXT NULL DEFAULT NULL, PRIMARY KEY (`idcrawler`));``
