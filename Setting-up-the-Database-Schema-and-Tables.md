@@ -3,7 +3,6 @@ Pineapple Chatbot uses MySQL to store keywords and urls that are provided by our
 **CHATBOT_DEV**
   - crawler
     - crawlerid
-    - term
     - keywords
     - url
 
