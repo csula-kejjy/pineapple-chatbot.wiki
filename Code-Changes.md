@@ -1,15 +1,5 @@
 Finally, there are still a few code changes required.
 
-## ..\pineapple-chatbot\app\views.py
-
-For **views.py**, there are three changes that are required.
-
-* Change the **botName** parameter to correspond with the name you gave your Lex Bot on AWS  
-* Change the **botAlias** parameter to correspond with the alias you gave your Lex Bot on AWS
-* Change the **userId** parameter to a number. Note that if you have more than two instances running, having the same **userId** will result in conflicting issues.  
-
-![Snippet of lines 38 - 46 in App.py](https://github.com/csula-kejjy/pineapple-chatbot/blob/master/wiki/images/app_lines_38_46.PNG?raw=true)
-
 ## ..\pineapple-chatbot\system\credentials.py
 
 The **credentials.py** file manages the details for the database connection.
